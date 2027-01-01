@@ -50,16 +50,4 @@ The app uses a clean architecture: data, domain, presentation and services layer
 
 ## How I tested it
 
-<!-- Fill in with what you actually did. Keep it true. Examples to choose from:
-- Number of test cases you wrote, and the areas they cover
-- Devices and Android/iOS versions you tested on
-- Edge cases: poor card photos, one-sided cards, offline use, switching users with biometrics on
-- Bugs you found and fixed before release
-- Google Play pre-launch report or closed testing track
-Make each line below visible only if you really did it:
-- Tested business-card scanning with front-only and front-and-back cards.
-- Tested biometric login when a different user signs in on the same phone.
-- Tested ad frequency rules for free users and the "no ads" rule for Premium users.
--->
-
 - Released through the Google Play review process.
