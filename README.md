@@ -8,7 +8,7 @@ Scan a business card, save the contact, set a reminder to follow up, and share y
 🟢 **Live on Google Play:** [Get Smart Rolodex](https://play.google.com/store/apps/details?id=com.smartrolodex.smart_rolodex)
 🌐 **Website:** [smartrolodex.molaton.org](https://smartrolodex.molaton.org)
 
-> The source code is private. This page shows what the app does, how it is built and how I tested it.
+> The source code is private. This page shows what the app does, and how it is built.
 
 ---
 
@@ -48,6 +48,6 @@ The app uses a clean architecture: data, domain, presentation and services layer
 
 ---
 
-## How I tested it
+## Release
 
 - Released through the Google Play review process.
